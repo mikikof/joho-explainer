@@ -3,7 +3,7 @@
 # 使い方: ./sync_from_dev.sh  → その後 git add/commit/push
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-DEV="/Users/mikiokofune/my-company/.company/media/webツール/情報"
+DEV="$HOME/my-company/.company/media/webツール/情報"
 [[ -d "$DEV" ]] || { echo "ERROR: dev source not found: $DEV" >&2; exit 1; }
 # 末尾が / のものは複数ページのシリーズ（ディレクトリ）。解説ツールは順にこの形へ移る。
 # 旧 1 ファイル版は、ハブ index のカードを差し替えるまで残す（消すとリンクが切れる）。
